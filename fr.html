@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité AppInstallWatcher</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        h1 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+        h2 { color: #333; }
+        .footer { margin-top: 40px; border-top: 1px solid #eee; padding-top: 10px; font-size: 0.9em; color: #666; }
+    </style>
+</head>
+<body>
+
+    <h1>Politique de confidentialité AppInstallWatcher</h1>
+
+    <p>Cette politique de confidentialité régit votre utilisation de l'application logicielle AppInstallWatcher (« Application ») pour appareils mobiles, créée par Kuro App Works.</p>
+
+    <h2>1. Informations fournies par l'utilisateur et stockage des données</h2>
+    <p>La fonctionnalité principale de l'Application est de surveiller les nouvelles applications installées sur votre appareil et de vous en informer pour empêcher les installations non autorisées. Pour fournir ce service, l'Application gère les données suivantes :</p>
+    <ul>
+        <li>Liste des noms de packages des applications installées</li>
+        <li>Noms et icônes des applications</li>
+        <li>Horodatages d'installation</li>
+        <li>Préférences de l'utilisateur (paramètres de notification, intervalles de rappel et paramètres de l'interface utilisateur)</li>
+    </ul>
+    <p>Toutes les données susmentionnées sont stockées exclusivement sur votre appareil (dans les SharedPreferences locales et le stockage privé). <strong>Aucune donnée personnelle ou privée de l'utilisateur, y compris la liste de vos applications installées, n'est transmise ni stockée sur des serveurs externes (y compris ceux de Kuro App Works) ou des services cloud tiers.</strong></p>
+
+    <h2>2. Surveillance des applications installées</h2>
+    <p>Pour détecter efficacement les nouvelles installations, l'Application utilise les capacités système suivantes :</p>
+    <ul>
+        <li><strong>Requête de tous les packages (Query All Packages) :</strong> L'Application demande l'autorisation d'interroger la liste complète des packages installés sur votre appareil. Ceci est utilisé uniquement pour comparer la liste actuelle avec les états précédents afin d'identifier les applications nouvellement ajoutées.</li>
+        <li><strong>Service de premier plan (Foreground Service) :</strong> L'Application exécute un moniteur d'arrière-plan en tant que service de premier plan (avec une notification persistante) pour assurer une détection fiable des événements d'installation en temps réel, même lorsque l'Application n'est pas activement utilisée.</li>
+    </ul>
+    <p>L'Application ne lit que les informations de base du package (nom, libellé et heure d'installation) et n'accède à aucune donnée à l'intérieur d'autres applications ni ne surveille votre utilisation de ces applications.</p>
+
+    <h2>3. Informations collectées automatiquement</h2>
+    <p>À l'heure actuelle, l'Application n'utilise aucun service de publicité ou d'analyse tiers (tels que Google AdMob ou Firebase Analytics). Aucune information n'est automatiquement collectée par des tiers via l'utilisation de cette Application.</p>
+
+    <h2>4. Sécurité</h2>
+    <p>Nous nous soucions de la protection de la confidentialité de vos informations stockées localement. Nous fournissons des garanties physiques, électroniques et procédurales pour protéger les informations que nous traitons et maintenons. Par exemple, nous limitons l'accès à ces informations aux employés et sous-traitants autorisés qui ont besoin de connaître ces informations pour exploiter, développer ou améliorer notre Application.</p>
+
+    <h2>5. Modifications de cette politique de confidentialité</h2>
+    <p>Cette politique de confidentialité peut être mise à jour de temps en temps pour toute raison. Nous vous informerons de tout changement en publiant la nouvelle politique de confidentialité ici. Il vous est conseillé de consulter régulièrement cette politique de confidentialité pour tout changement.</p>
+
+    <div class="footer">
+        <p>Dernière mise à jour : 14 juin 2026</p>
+        <p>Kuro App Works</p>
+        <p>Contact : <strong>kuroappworks+contact@gmail.com</strong></p>
+    </div>
+
+    <div class="language-links">
+        <h3>Autres langues</h3>
+        <ul>
+            <li><a href="en.html">English (Anglais)</a></li>
+            <li><a href="ja.html">日本語 (Japonais)</a></li>
+            <li><a href="zh.html">中文 (Chinois)</a></li>
+            <li><a href="ko.html">한국어 (Coréen)</a></li>
+            <li><a href="de.html">Deutsch (Allemand)</a></li>
+            <li><a href="es.html">Español (Espagnol)</a></li>
+            <li><a href="hi.html">हिन्दी (Hindi)</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>

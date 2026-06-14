@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppInstallWatcher 隐私政策</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        h1 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+        h2 { color: #333; }
+        .footer { margin-top: 40px; border-top: 1px solid #eee; padding-top: 10px; font-size: 0.9em; color: #666; }
+    </style>
+</head>
+<body>
+
+    <h1>AppInstallWatcher 隐私政策</h1>
+
+    <p>本隐私政策适用于由 Kuro App Works 开发的移动设备软件应用 AppInstallWatcher（以下简称“本应用”）的使用。</p>
+
+    <h2>1. 用户提供的信息与数据存储</h2>
+    <p>本应用的核心功能是监控设备中新安装的应用，并向您发送通知以防止未经授权的安装。为了提供此服务，本应用管理以下数据：</p>
+    <ul>
+        <li>已安装应用的包名列表</li>
+        <li>应用名称和图标</li>
+        <li>安装时间戳</li>
+        <li>用户偏好设置（通知设置、提醒间隔和 UI 设置）</li>
+    </ul>
+    <p>上述所有数据均仅存储在您的设备上（在本地 SharedPreferences 和私有存储空间中）。<strong>包括您的已安装应用列表在内的任何个人或私人用户数据，均不会被传输至或存储在任何外部服务器（包括 Kuro App Works 的服务器）或第三方云服务中。</strong></p>
+
+    <h2>2. 安装应用的监控</h2>
+    <p>为了有效地检测新安装的应用，本应用利用以下系统能力：</p>
+    <ul>
+        <li><strong>查询所有包 (Query All Packages)：</strong> 本应用请求查询设备上所有已安装包列表的权限。这仅用于将当前列表与之前的状态进行比较，以识别新添加的应用。</li>
+        <li><strong>前台服务 (Foreground Service)：</strong> 本应用以带有持久通知的前台服务形式运行后台监控，以确保即使在应用未被激活使用时，也能实时可靠地检测安装事件。</li>
+    </ul>
+    <p>本应用仅读取基本的包信息（名称、标签和安装时间），不会访问其他应用内的任何数据，也不会监控您对这些应用的使用情况。</p>
+
+    <h2>3. 自动收集的信息</h2>
+    <p>目前，本应用不使用任何第三方广告或分析服务（如 Google AdMob 或 Firebase Analytics）。在使用本应用的过程中，第三方不会自动收集任何信息。</p>
+
+    <h2>4. 安全性</h2>
+    <p>我们非常重视对本地存储信息的机密性保护。我们提供物理、电子和程序性保障来保护我们处理和维护的信息。例如，我们将此类信息的访问权限仅限于为了运行、开发或改进本应用而需要了解该信息的授权员工和承包商。</p>
+
+    <h2>5. 隐私政策的变更</h2>
+    <p>本隐私政策可能会因任何原因不时更新。如有变更，我们将通过在此发布新版隐私政策来通知您。建议您定期查看本隐私政策以了解任何变更。</p>
+
+    <div class="footer">
+        <p>最后更新日期：2026年6月14日</p>
+        <p>Kuro App Works</p>
+        <p>联系方式：<strong>kuroappworks+contact@gmail.com</strong></p>
+    </div>
+
+    <div class="language-links">
+        <h3>其他语言</h3>
+        <ul>
+            <li><a href="en.html">English (英语)</a></li>
+            <li><a href="ja.html">日本語 (日语)</a></li>
+            <li><a href="ko.html">한국어 (韩语)</a></li>
+            <li><a href="fr.html">Français (法语)</a></li>
+            <li><a href="de.html">Deutsch (德语)</a></li>
+            <li><a href="es.html">Español (西班牙语)</a></li>
+            <li><a href="hi.html">हिन्दी (印地语)</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>

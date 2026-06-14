@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppInstallWatcher プライバシーポリシー</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        h1 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+        h2 { color: #333; }
+        .footer { margin-top: 40px; border-top: 1px solid #eee; padding-top: 10px; font-size: 0.9em; color: #666; }
+    </style>
+</head>
+<body>
+
+    <h1>AppInstallWatcher プライバシーポリシー</h1>
+
+    <p>このプライバシーポリシーは、Kuro App Worksが作成したモバイルデバイス向けソフトウェアアプリケーション「AppInstallWatcher」（以下「本アプリ」）のご利用に適用されます。</p>
+
+    <h2>1. ユーザー提供情報およびデータの保存</h2>
+    <p>本アプリの主な機能は、デバイスに新しくインストールされたアプリを監視し、意図しないインストールを防ぐためにお知らせすることです。このサービスの提供にあたり、本アプリは以下のデータを管理します：</p>
+    <ul>
+        <li>インストール済みアプリのパッケージ名リスト</li>
+        <li>アプリ名およびアイコン</li>
+        <li>インストール日時</li>
+        <li>ユーザー設定（通知設定、定期確認の間隔、UI設定など）</li>
+    </ul>
+    <p>上記のデータはすべて、お客様のデバイス内（ローカルのSharedPreferencesおよびプライベートストレージ）にのみ保存されます。<strong>インストール済みアプリのリストを含む、いかなる個人情報やプライベートデータも、外部サーバー（Kuro App Worksのサーバーを含む）やサードパーティのクラウドサービスに送信または保存されることはありません。</strong></p>
+
+    <h2>2. インストール済みアプリの監視</h2>
+    <p>新しいインストールを効率的に検知するため、本アプリは以下のシステム機能を利用します：</p>
+    <ul>
+        <li><strong>全パッケージの照会 (Query All Packages):</strong> デバイスにインストールされている全パッケージのリストを取得する権限をリクエストします。これは、現在のリストと以前の状態を比較し、新しく追加されたアプリを特定するためだけに利用されます。</li>
+        <li><strong>フォアグラウンドサービス:</strong> 本アプリを積極的に使用していない間でもリアルタイムでインストールイベントを確実に検知するため、常駐通知を伴うフォアグラウンドサービスとしてバックグラウンド監視を実行します。</li>
+    </ul>
+    <p>本アプリが読み取るのは基本的なパッケージ情報（名前、ラベル、インストール時間）のみであり、他のアプリ内のデータにアクセスしたり、それらのアプリの利用状況を監視したりすることはありません。</p>
+
+    <h2>3. 自動収集される情報</h2>
+    <p>現時点において、本アプリはサードパーティの広告サービスや分析サービス（Google AdMobやFirebase Analyticsなど）を利用していません。本アプリのご利用を通じて、サードパーティにより自動的に収集される情報はありません。</p>
+
+    <h2>4. セキュリティ</h2>
+    <p>私たちは、ローカルに保存されたお客様の情報という機密性を保護することに細心の注意を払っています。処理および維持する情報を保護するため、物理的、電子的、および手続き的な安全策を提供しています。例えば、本アプリの運営、開発、改善に必要であると認められた権限を持つ従業員および請負業者にのみ、これらの情報へのアクセスを制限しています。</p>
+
+    <h2>5. プライバシーポリシーの変更</h2>
+    <p>このプライバシーポリシーは、理由を問わず随時更新されることがあります。変更がある場合は、新しいプライバシーポリシーをここに掲載してお知らせします。定期的に本ポリシーを確認されることをお勧めします。</p>
+
+    <div class="footer">
+        <p>最終更新日: 2026年6月14日</p>
+        <p>Kuro App Works</p>
+        <p>お問い合わせ: <strong>kuroappworks+contact@gmail.com</strong></p>
+    </div>
+
+    <div class="language-links">
+        <h3>他言語</h3>
+        <ul>
+            <li><a href="en.html">English (英語)</a></li>
+            <li><a href="zh.html">中文 (中国語)</a></li>
+            <li><a href="ko.html">한국어 (韓国語)</a></li>
+            <li><a href="fr.html">Français (フランス語)</a></li>
+            <li><a href="de.html">Deutsch (ドイツ語)</a></li>
+            <li><a href="es.html">Español (スペイン語)</a></li>
+            <li><a href="hi.html">हिन्दी (ヒンディー語)</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>

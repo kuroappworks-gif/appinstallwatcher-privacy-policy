@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppInstallWatcher Datenschutzerklärung</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        h1 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+        h2 { color: #333; }
+        .footer { margin-top: 40px; border-top: 1px solid #eee; padding-top: 10px; font-size: 0.9em; color: #666; }
+    </style>
+</head>
+<body>
+
+    <h1>AppInstallWatcher Datenschutzerklärung</h1>
+
+    <p>Diese Datenschutzerklärung regelt die Nutzung der von Kuro App Works entwickelten Softwareanwendung AppInstallWatcher („Anwendung“) für mobile Geräte.</p>
+
+    <h2>1. Vom Benutzer bereitgestellte Informationen und Datenspeicherung</h2>
+    <p>Die Kernfunktion der Anwendung besteht darin, neu installierte Anwendungen auf Ihrem Gerät zu überwachen und Sie zu benachrichtigen, um nicht autorisierte Installationen zu verhindern. Um diesen Dienst bereitzustellen, verwaltet die Anwendung folgende Daten:</p>
+    <ul>
+        <li>Liste der Paketnamen installierter Anwendungen</li>
+        <li>Anwendungsnamen und -symbole</li>
+        <li>Installationszeitstempel</li>
+        <li>Benutzereinstellungen (Benachrichtigungseinstellungen, Erinnerungsintervalle und UI-Einstellungen)</li>
+    </ul>
+    <p>Alle oben genannten Daten werden ausschließlich auf Ihrem Gerät gespeichert (in den lokalen SharedPreferences und im privaten Speicher). <strong>Es werden keine persönlichen oder privaten Benutzerdaten, einschließlich der Liste Ihrer installierten Apps, an externe Server (einschließlich der von Kuro App Works) oder Drittanbieter-Cloud-Dienste übertragen oder dort gespeichert.</strong></p>
+
+    <h2>2. Überwachung installierter Anwendungen</h2>
+    <p>Um neue Installationen effektiv zu erkennen, nutzt die Anwendung folgende Systemfunktionen:</p>
+    <ul>
+        <li><strong>Abfrage aller Pakete (Query All Packages):</strong> Die Anwendung fordert die Berechtigung an, die vollständige Liste der installierten Pakete auf Ihrem Gerät abzufragen. Dies dient ausschließlich dazu, die aktuelle Liste mit vorherigen Zuständen zu vergleichen, um neu hinzugefügte Apps zu identifizieren.</li>
+        <li><strong>Vordergrunddienst (Foreground Service):</strong> Die Anwendung führt einen Hintergrundmonitor als Vordergrunddienst (mit einer dauerhaften Benachrichtigung) aus, um eine zuverlässige Erkennung von Installationsereignissen in Echtzeit zu gewährleisten, auch wenn die Anwendung nicht aktiv genutzt wird.</li>
+    </ul>
+    <p>Die Anwendung liest nur grundlegende Paketinformationen (Name, Bezeichnung und Installationszeit) und greift weder auf Daten innerhalb anderer Anwendungen zu noch überwacht sie deren Nutzung.</p>
+
+    <h2>3. Automatisch erfasste Informationen</h2>
+    <p>Zum jetzigen Zeitpunkt nutzt die Anwendung keine Werbe- oder Analysedienste von Drittanbietern (wie Google AdMob oder Firebase Analytics). Durch die Nutzung dieser Anwendung werden keine Informationen automatisch von Drittanbietern erfasst.</p>
+
+    <h2>4. Sicherheit</h2>
+    <p>Wir legen großen Wert auf den Schutz der Vertraulichkeit Ihrer lokal gespeicherten Informationen. Wir bieten physische, elektronische und verfahrenstechnische Schutzmaßnahmen zum Schutz der von uns verarbeiteten und verwalteten Informationen. Beispielsweise beschränken wir den Zugriff auf diese Informationen auf autorisierte Mitarbeiter und Auftragnehmer, die diese Informationen benötigen, um unsere Anwendung zu betreiben, zu entwickeln oder zu verbessern.</p>
+
+    <h2>5. Änderungen dieser Datenschutzerklärung</h2>
+    <p>Diese Datenschutzerklärung kann aus verschiedenen Gründen von Zeit zu Zeit aktualisiert werden. Wir werden Sie über etwaige Änderungen durch die Veröffentlichung der neuen Datenschutzerklärung hier informieren. Es wird empfohlen, diese Datenschutzerklärung regelmäßig auf Änderungen zu prüfen.</p>
+
+    <div class="footer">
+        <p>Zuletzt aktualisiert: 14. Juni 2026</p>
+        <p>Kuro App Works</p>
+        <p>Kontakt: <strong>kuroappworks+contact@gmail.com</strong></p>
+    </div>
+
+    <div class="language-links">
+        <h3>Andere Sprachen</h3>
+        <ul>
+            <li><a href="en.html">English (Englisch)</a></li>
+            <li><a href="ja.html">日本語 (Japanisch)</a></li>
+            <li><a href="zh.html">中文 (Chinesisch)</a></li>
+            <li><a href="ko.html">한국어 (Koreanisch)</a></li>
+            <li><a href="fr.html">Français (Französisch)</a></li>
+            <li><a href="es.html">Español (Spanisch)</a></li>
+            <li><a href="hi.html">हिन्दी (Hindi)</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>
